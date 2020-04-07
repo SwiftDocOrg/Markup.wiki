@@ -24,10 +24,10 @@ public required init?(rawValue: UnsafeMutableRawPointer)
 
 ## Properties
 
-### `name`
+### `target`
 
 ``` swift
-var name: String
+var target: String
 ```
 
 ## Methods
