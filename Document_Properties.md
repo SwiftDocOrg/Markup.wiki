@@ -10,108 +10,64 @@ public struct Properties: OptionSet
 
 ## Initializers
 
-## init(rawValue:)
+### `init(rawValue:)`
 
 ``` swift
 public init(rawValue: Int32)
 ```
 
-## init?(rawValue:)
-
-``` swift
-public required init?(rawValue: UnsafeMutableRawPointer)
-```
-
-## init?(version:)
-
-``` swift
-public convenience init?(version: String? = nil)
-```
-
 ## Properties
 
-## description
-
-``` swift
-var description: String
-```
-
-## dtdValid
-
-DTD validation was successful
-
-``` swift
-let dtdValid = Properties(XML_DOC_DTDVALID)
-```
-
-## internalProcessing
-
-Built for internal processing
-
-``` swift
-let internalProcessing = Properties(XML_DOC_INTERNAL)
-```
-
-## namespaceDefinitions
-
-``` swift
-var namespaceDefinitions: [Namespace]
-```
-
-## namespaceValid
-
-Document is Namespace valid
-
-``` swift
-let namespaceValid = Properties(XML_DOC_NSVALID)
-```
-
-## performedXIncludeSubstitution
-
-XInclude substitution was done
-
-``` swift
-let performedXIncludeSubstitution = Properties(XML_DOC_XINCLUDE)
-```
-
-## properties
-
-``` swift
-var properties: Properties
-```
-
-## rawValue
+### `rawValue`
 
 ``` swift
 var rawValue: Int32
 ```
 
-## userBuilt
-
-Document was built using the API and not by parsing an instance
-
-``` swift
-let userBuilt = Properties(XML_DOC_USERBUILT)
-```
-
-## wellFormed
+### `wellFormed`
 
 Document is XML well formed
 
 ``` swift
-let wellFormed = Properties(XML_DOC_WELLFORMED)
+let wellFormed
 ```
 
-## Methods
+### `namespaceValid`
 
-## evaluate(xpath:)
+Document is Namespace valid
 
 ``` swift
-public func evaluate(xpath: XPath.Expression) -> XPath.Object?
+let namespaceValid
 ```
 
-## search(xpath:)
+### `dtdValid`
+
+DTD validation was successful
 
 ``` swift
-public func search(xpath: XPath.Expression) -> [Element]
+let dtdValid
+```
+
+### `performedXIncludeSubstitution`
+
+XInclude substitution was done
+
+``` swift
+let performedXIncludeSubstitution
+```
+
+### `userBuilt`
+
+Document was built using the API and not by parsing an instance
+
+``` swift
+let userBuilt
+```
+
+### `internalProcessing`
+
+Built for internal processing
+
+``` swift
+let internalProcessing
 ```

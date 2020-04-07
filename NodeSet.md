@@ -10,7 +10,7 @@ public final class NodeSet: RawRepresentable, Hashable
 
 ## Initializers
 
-## init(rawValue:)
+### `init(rawValue:)`
 
 ``` swift
 public init(rawValue: xmlNodeSetPtr)
@@ -18,7 +18,7 @@ public init(rawValue: xmlNodeSetPtr)
 
 ## Properties
 
-## rawValue
+### `rawValue`
 
 ``` swift
 var rawValue: xmlNodeSetPtr

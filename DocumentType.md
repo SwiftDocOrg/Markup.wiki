@@ -10,7 +10,7 @@ public final class DocumentType: Node
 
 ## Initializers
 
-## init?(rawValue:)
+### `init?(rawValue:)`
 
 ``` swift
 public required init?(rawValue: UnsafeMutableRawPointer)
@@ -18,19 +18,19 @@ public required init?(rawValue: UnsafeMutableRawPointer)
 
 ## Properties
 
-## externalId
-
-``` swift
-var externalId: String?
-```
-
-## name
+### `name`
 
 ``` swift
 var name: String
 ```
 
-## systemId
+### `externalId`
+
+``` swift
+var externalId: String?
+```
+
+### `systemId`
 
 ``` swift
 var systemId: String?

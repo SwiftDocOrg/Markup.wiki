@@ -10,21 +10,29 @@ public final class ProcessingInstruction: Node
 
 ## Initializers
 
-## init?(name:content:)
+### `init?(name:content:)`
 
 ``` swift
 public convenience init?(name: String, content: String?)
 ```
 
-## init?(rawValue:)
+### `init?(rawValue:)`
 
 ``` swift
 public required init?(rawValue: UnsafeMutableRawPointer)
 ```
 
+## Properties
+
+### `name`
+
+``` swift
+var name: String
+```
+
 ## Methods
 
-## remove()
+### `remove()`
 
 ``` swift
 public func remove()

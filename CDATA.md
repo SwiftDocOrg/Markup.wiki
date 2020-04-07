@@ -10,13 +10,13 @@ public final class CDATA: Node
 
 ## Initializers
 
-## init?(content:in:)
+### `init?(content:in:)`
 
 ``` swift
 public convenience init?(content: String, in document: Document)
 ```
 
-## init?(rawValue:)
+### `init?(rawValue:)`
 
 ``` swift
 public required init?(rawValue: UnsafeMutableRawPointer)

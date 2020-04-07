@@ -6,31 +6,31 @@ public final class Expression: RawRepresentable
 
 ## Inheritance
 
-`RawRepresentable`
+`ExpressibleByStringLiteral`, `RawRepresentable`
 
 ## Initializers
 
-## init(stringLiteral:)
-
-``` swift
-public convenience init(stringLiteral value: String)
-```
-
-## init?(\_:)
-
-``` swift
-public convenience init?(_ string: String)
-```
-
-## init?(rawValue:)
+### `init?(rawValue:)`
 
 ``` swift
 public required init?(rawValue: xmlXPathCompExprPtr)
 ```
 
+### `init?(_:)`
+
+``` swift
+public convenience init?(_ string: String)
+```
+
+### `init(stringLiteral:)`
+
+``` swift
+public convenience init(stringLiteral value: String)
+```
+
 ## Properties
 
-## rawValue
+### `rawValue`
 
 ``` swift
 var rawValue: xmlXPathCompExprPtr

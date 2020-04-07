@@ -8,6 +8,36 @@ public final class Namespace: RawRepresentable
 
 `RawRepresentable`
 
-## Nested Types
+## Initializers
 
-[`Namespace.Kind`](Namespace_Kind)
+### `init(rawValue:)`
+
+``` swift
+public required init(rawValue: xmlNsPtr)
+```
+
+## Properties
+
+### `context`
+
+``` swift
+var context: Document?
+```
+
+### `uri`
+
+``` swift
+var uri: String?
+```
+
+### `prefix`
+
+``` swift
+var prefix: String?
+```
+
+### `rawValue`
+
+``` swift
+var rawValue: xmlNsPtr
+```

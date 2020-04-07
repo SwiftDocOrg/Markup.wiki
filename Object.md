@@ -10,31 +10,31 @@ public enum Object
 
 ## Enumeration Cases
 
-## boolean
-
-``` swift
-case boolean(: Bool)
-```
-
-## nodeSet
+### `nodeSet`
 
 ``` swift
 case nodeSet(: NodeSet)
 ```
 
-## number
+### `boolean`
+
+``` swift
+case boolean(: Bool)
+```
+
+### `number`
 
 ``` swift
 case number(: Double)
 ```
 
-## string
+### `string`
 
 ``` swift
 case string(: String)
 ```
 
-## undefined
+### `undefined`
 
 ``` swift
 case undefined
@@ -42,7 +42,7 @@ case undefined
 
 ## Initializers
 
-## init?(rawValue:)
+### `init?(rawValue:)`
 
 ``` swift
 public init?(rawValue: xmlXPathObjectPtr)

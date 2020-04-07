@@ -8,19 +8,41 @@ public final class Element: Node
 
 [`Node`](Node)
 
-## Nested Types
+## Initializers
 
-[`Element.CloningBehavior`](Element_CloningBehavior)
+### `init(name:)`
+
+``` swift
+public convenience init(name: String)
+```
+
+### `init?(rawValue:)`
+
+``` swift
+public required init?(rawValue: UnsafeMutableRawPointer)
+```
 
 ## Properties
 
-## namespace
+### `document`
+
+``` swift
+var document: Document?
+```
+
+### `name`
+
+``` swift
+var name: String
+```
+
+### `namespace`
 
 ``` swift
 var namespace: Namespace?
 ```
 
-## namespaceDefinitions
+### `namespaceDefinitions`
 
 ``` swift
 var namespaceDefinitions: [Namespace]
@@ -28,26 +50,62 @@ var namespaceDefinitions: [Namespace]
 
 ## Methods
 
-## evaluate(xpath:)
+### `append(sibling:)`
 
 ``` swift
-public func evaluate(xpath: XPath.Expression) -> XPath.Object?
+public func append(sibling node: Node)
 ```
 
-## evaluate(xpath:)
+### `prepend(sibling:)`
 
 ``` swift
-public func evaluate(xpath: XPath.Expression) -> XPath.Object?
+public func prepend(sibling node: Node)
 ```
 
-## search(xpath:)
+### `replace(with:)`
+
+``` swift
+public func replace(with node: Node)
+```
+
+### `insert(child:)`
+
+``` swift
+public func insert(child node: Node)
+```
+
+### `wrap(inside:)`
+
+``` swift
+public func wrap(inside element: Element)
+```
+
+### `remove()`
+
+``` swift
+public func remove()
+```
+
+### `search(xpath:)`
 
 ``` swift
 public func search(xpath: XPath.Expression) -> [Element]
 ```
 
-## search(xpath:)
+### `evaluate(xpath:)`
+
+``` swift
+public func evaluate(xpath: XPath.Expression) -> XPath.Object?
+```
+
+### `search(xpath:)`
 
 ``` swift
 public func search(xpath: XPath.Expression) -> [Element]
+```
+
+### `evaluate(xpath:)`
+
+``` swift
+public func evaluate(xpath: XPath.Expression) -> XPath.Object?
 ```

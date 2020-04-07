@@ -6,194 +6,136 @@ public final class Document: DOM.Document
 
 ## Inheritance
 
-`DOM.Document`, `DOM.Document`, [`Node`](Node)
-
-## Nested Types
-
-[`Document.CloningBehavior`](Document_CloningBehavior), [`Document.Properties`](Document_Properties)
+[`Node`](Node), `DOM.Document`, `DOM.Document`
 
 ## Initializers
 
-## init?()
+### `init?()`
 
 ``` swift
 public convenience init?()
 ```
 
-## init?(rawValue:)
+### `init?(rawValue:)`
 
 ``` swift
 public required init?(rawValue: UnsafeMutableRawPointer)
 ```
 
-## init?(string:baseURL:encoding:options:)
+### `init?(string:baseURL:encoding:options:)`
 
 ``` swift
 public convenience init?(string: String, baseURL url: URL? = nil, encoding: String.Encoding = .utf8, options: Parser.Options = [.suppressWarnings, .suppressErrors, .relaxed]) throws
 ```
 
-## init?(string:baseURL:encoding:options:)
+### `init?(version:)`
+
+``` swift
+public convenience init?(version: String? = nil)
+```
+
+### `init?(rawValue:)`
+
+``` swift
+public required init?(rawValue: UnsafeMutableRawPointer)
+```
+
+### `init?(string:baseURL:encoding:options:)`
 
 ``` swift
 public convenience init?(string: String, baseURL url: URL? = nil, encoding: String.Encoding = .utf8, options: Parser.Options = [.suppressWarnings, .suppressErrors, .relaxed]) throws
-```
-
-## init?(string:baseURL:encoding:options:)
-
-``` swift
-public convenience init?(string: String, baseURL url: URL? = nil, encoding: String.Encoding = .utf8, options: Parser.Options = [.suppressWarnings, .suppressErrors, .relaxed]) throws
-```
-
-## init?(string:baseURL:encoding:options:)
-
-``` swift
-public convenience init?(string: String, baseURL url: URL? = nil, encoding: String.Encoding = .utf8, options: Parser.Options = [.suppressWarnings, .suppressErrors, .relaxed]) throws
-```
-
-## init?(string:baseURL:encoding:options:)
-
-``` swift
-public convenience init?(string: String, baseURL url: URL? = nil, encoding: String.Encoding = .utf8, options: Parser.Options = [.suppressWarnings, .suppressErrors, .relaxed]) throws
-```
-
-## init?(string:baseURL:encoding:options:)
-
-``` swift
-public convenience init?(string: String, baseURL url: URL? = nil, encoding: String.Encoding = .utf8, options: Parser.Options = [.suppressWarnings, .suppressErrors, .relaxed]) throws
-```
-
-## init?(string:options:)
-
-``` swift
-public convenience init?(string: String, options: Parser.Options = [.suppressWarnings, .suppressErrors, .relaxed]) throws
-```
-
-## init?(string:options:)
-
-``` swift
-public convenience init?(string: String, options: Parser.Options = [.suppressWarnings, .suppressErrors, .relaxed]) throws
-```
-
-## init?(string:options:)
-
-``` swift
-public convenience init?(string: String, options: Parser.Options = [.suppressWarnings, .suppressErrors, .relaxed]) throws
-```
-
-## init?(string:options:)
-
-``` swift
-public convenience init?(string: String, options: Parser.Options = [.suppressWarnings, .suppressErrors, .relaxed]) throws
-```
-
-## init?(string:options:)
-
-``` swift
-public convenience init?(string: String, options: Parser.Options = [.suppressWarnings, .suppressErrors, .relaxed]) throws
-```
-
-## init?(string:options:)
-
-``` swift
-public convenience init?(string: String, options: Parser.Options = [.suppressWarnings, .suppressErrors, .relaxed]) throws
 ```
 
 ## Properties
 
-## body
+### `type`
 
 ``` swift
-var body: Element?
+var type: DocumentType?
 ```
 
-## description
+### `version`
 
 ``` swift
-var description: String
+var version: String?
 ```
 
-## head
+### `encoding`
+
+``` swift
+var encoding: String.Encoding
+```
+
+### `root`
+
+``` swift
+var root: Element?
+```
+
+### `head`
 
 ``` swift
 var head: Element?
 ```
 
-## title
+### `body`
+
+``` swift
+var body: Element?
+```
+
+### `title`
 
 ``` swift
 var title: String?
 ```
 
+### `description`
+
+``` swift
+var description: String
+```
+
+### `properties`
+
+``` swift
+var properties: Properties
+```
+
+### `namespaceDefinitions`
+
+``` swift
+var namespaceDefinitions: [Namespace]
+```
+
+### `description`
+
+``` swift
+var description: String
+```
+
 ## Methods
 
-## evaluate(xpath:)
-
-``` swift
-public func evaluate(xpath: String) -> XPath.Object?
-```
-
-## evaluate(xpath:)
-
-``` swift
-public func evaluate(xpath: XPath.Expression) -> XPath.Object?
-```
-
-## evaluate(xpath:)
-
-``` swift
-public func evaluate(xpath: XPath.Expression) -> XPath.Object?
-```
-
-## evaluate(xpath:)
-
-``` swift
-public func evaluate(xpath: String) -> XPath.Object?
-```
-
-## evaluate(xpath:)
-
-``` swift
-public func evaluate(xpath: String) -> XPath.Object?
-```
-
-## evaluate(xpath:)
-
-``` swift
-public func evaluate(xpath: XPath.Expression) -> XPath.Object?
-```
-
-## search(xpath:)
-
-``` swift
-public func search(xpath: XPath.Expression) -> [Element]
-```
-
-## search(xpath:)
+### `search(xpath:)`
 
 ``` swift
 public func search(xpath: String) -> [Element]
 ```
 
-## search(xpath:)
+### `evaluate(xpath:)`
+
+``` swift
+public func evaluate(xpath: String) -> XPath.Object?
+```
+
+### `search(xpath:)`
 
 ``` swift
 public func search(xpath: XPath.Expression) -> [Element]
 ```
 
-## search(xpath:)
+### `evaluate(xpath:)`
 
 ``` swift
-public func search(xpath: String) -> [Element]
-```
-
-## search(xpath:)
-
-``` swift
-public func search(xpath: XPath.Expression) -> [Element]
-```
-
-## search(xpath:)
-
-``` swift
-public func search(xpath: String) -> [Element]
+public func evaluate(xpath: XPath.Expression) -> XPath.Object?
 ```

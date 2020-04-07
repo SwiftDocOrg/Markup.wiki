@@ -6,11 +6,11 @@ public enum Kind
 
 ## Inheritance
 
-`Hashable`
+`Hashable`, `RawRepresentable`
 
 ## Nested Type Aliases
 
-## RawValue
+### `RawValue`
 
 ``` swift
 public typealias RawValue = xmlNsType
@@ -18,27 +18,21 @@ public typealias RawValue = xmlNsType
 
 ## Enumeration Cases
 
-## global
-
-``` swift
-case global
-```
-
-## local
+### `local`
 
 ``` swift
 case local
 ```
 
-## Initializers
-
-## init(rawValue:)
+### `global`
 
 ``` swift
-public required init(rawValue: xmlNsPtr)
+case global
 ```
 
-## init?(rawValue:)
+## Initializers
+
+### `init?(rawValue:)`
 
 ``` swift
 public init?(rawValue: xmlNsType)
@@ -46,32 +40,8 @@ public init?(rawValue: xmlNsType)
 
 ## Properties
 
-## context
-
-``` swift
-var context: Document?
-```
-
-## prefix
-
-``` swift
-var prefix: String?
-```
-
-## rawValue
-
-``` swift
-var rawValue: xmlNsPtr
-```
-
-## rawValue
+### `rawValue`
 
 ``` swift
 var rawValue: xmlNsType
-```
-
-## uri
-
-``` swift
-var uri: String?
 ```

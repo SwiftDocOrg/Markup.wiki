@@ -10,33 +10,33 @@ public final class Context: RawRepresentable
 
 ## Initializers
 
-## init(rawValue:)
-
-``` swift
-public required init(rawValue: xmlXPathContextPtr)
-```
-
-## init?(document:)
+### `init?(document:)`
 
 ``` swift
 public convenience init?(document: Document)
 ```
 
-## init?(element:)
-
-``` swift
-public convenience init?(element: Element)
-```
-
-## init?(fragment:)
+### `init?(fragment:)`
 
 ``` swift
 public convenience init?(fragment: DocumentFragment)
 ```
 
+### `init?(element:)`
+
+``` swift
+public convenience init?(element: Element)
+```
+
+### `init(rawValue:)`
+
+``` swift
+public required init(rawValue: xmlXPathContextPtr)
+```
+
 ## Properties
 
-## rawValue
+### `rawValue`
 
 ``` swift
 var rawValue: xmlXPathContextPtr
@@ -44,13 +44,13 @@ var rawValue: xmlXPathContextPtr
 
 ## Methods
 
-## evaluate(expression:)
+### `evaluate(expression:)`
 
 ``` swift
 public func evaluate(expression: Expression) -> XPath.Object?
 ```
 
-## test(expression:)
+### `test(expression:)`
 
 ``` swift
 public func test(expression: Expression) throws -> Bool

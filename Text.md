@@ -6,43 +6,43 @@ public final class Text: Node
 
 ## Inheritance
 
-[`Node`](Node)
+[`Node`](Node), `ExpressibleByStringLiteral`
 
 ## Initializers
 
-## init(content:)
+### `init(content:)`
 
 ``` swift
 public convenience init(content: String)
 ```
 
-## init(stringLiteral:)
-
-``` swift
-public convenience init(stringLiteral value: String)
-```
-
-## init?(rawValue:)
+### `init?(rawValue:)`
 
 ``` swift
 public required init?(rawValue: UnsafeMutableRawPointer)
 ```
 
-## Methods
-
-## concatenate(\_:)
+### `init(stringLiteral:)`
 
 ``` swift
-public func concatenate(_ string: String) throws
+public convenience init(stringLiteral value: String)
 ```
 
-## merge(with:)
+## Methods
+
+### `merge(with:)`
 
 ``` swift
 public func merge(with node: Text) throws
 ```
 
-## remove()
+### `concatenate(_:)`
+
+``` swift
+public func concatenate(_ string: String) throws
+```
+
+### `remove()`
 
 ``` swift
 public func remove()

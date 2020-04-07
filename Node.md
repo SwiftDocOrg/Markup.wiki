@@ -6,41 +6,93 @@ open class Node: RawRepresentable, Equatable, Hashable, CustomStringConvertible
 
 ## Inheritance
 
-`CustomStringConvertible`, `Equatable`, `Hashable`, `RawRepresentable`
+[`Constructable`](Constructable), `CustomStringConvertible`, `Equatable`, `Hashable`, `RawRepresentable`
 
-## Nested Types
+## Initializers
 
-[`Node.SpacePreservingBehavior`](Node_SpacePreservingBehavior)
+### `init?(rawValue:)`
+
+``` swift
+public required init?(rawValue: UnsafeMutableRawPointer)
+```
+
+### `init?(_:)`
+
+``` swift
+public convenience init?(_ node: Node?)
+```
 
 ## Properties
 
-## next
+### `line`
 
 ``` swift
-var next: Node?
+var line: Int
 ```
 
-## parent
+### `isBlank`
+
+``` swift
+var isBlank: Bool
+```
+
+### `spacePreservingBehavior`
+
+``` swift
+var spacePreservingBehavior: SpacePreservingBehavior?
+```
+
+### `content`
+
+``` swift
+var content: String?
+```
+
+### `xpath`
+
+``` swift
+var xpath: String?
+```
+
+### `rawValue`
+
+``` swift
+var rawValue: UnsafeMutableRawPointer
+```
+
+### `description`
+
+``` swift
+var description: String
+```
+
+### `parent`
 
 ``` swift
 var parent: Node?
 ```
 
-## previous
+### `previous`
 
 ``` swift
 var previous: Node?
 ```
 
+### `next`
+
+``` swift
+var next: Node?
+```
+
 ## Methods
 
-## construct(with:)
+### `construct(with:)`
 
 ``` swift
 public static func construct(with rawValue: xmlNodePtr) -> Node?
 ```
 
-## construct(with:)
+### `construct(with:)`
 
 ``` swift
 public static func construct(with rawValue: xmlNodePtr) -> Node?

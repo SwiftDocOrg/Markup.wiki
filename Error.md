@@ -10,13 +10,13 @@ public enum Error
 
 ## Enumeration Cases
 
-## unknown
+### `unknown`
 
 ``` swift
 case unknown
 ```
 
-## unknown
+### `unknown`
 
 ``` swift
 case unknown
