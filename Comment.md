@@ -1,31 +1,37 @@
 # Comment
 
 ``` swift
-public final class Comment: Node
+public final class Comment: Node 
 ```
 
 ## Inheritance
 
-[`Node`](Node), `ExpressibleByStringLiteral`
+[`Node`](./Node), `ExpressibleByStringLiteral`
 
 ## Initializers
 
 ### `init(content:)`
 
 ``` swift
-public convenience init(content: String)
+public convenience init(content: String) 
 ```
 
 ### `init?(rawValue:)`
 
 ``` swift
-public required init?(rawValue: UnsafeMutableRawPointer)
+public required init?(rawValue: UnsafeMutableRawPointer) 
 ```
 
 ### `init(stringLiteral:)`
 
 ``` swift
-public convenience init(stringLiteral value: String)
+public convenience init(stringLiteral value: String) 
+```
+
+### `init(_:)`
+
+``` swift
+public convenience init(@StringBuilder _ builder: () -> String) 
 ```
 
 ## Methods
@@ -33,5 +39,5 @@ public convenience init(stringLiteral value: String)
 ### `remove()`
 
 ``` swift
-public func remove()
+public func remove() 
 ```

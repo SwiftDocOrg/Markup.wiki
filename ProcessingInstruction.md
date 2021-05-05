@@ -1,25 +1,31 @@
 # ProcessingInstruction
 
 ``` swift
-public final class ProcessingInstruction: Node
+public final class ProcessingInstruction: Node 
 ```
 
 ## Inheritance
 
-[`Node`](Node)
+[`Node`](./Node)
 
 ## Initializers
 
-### `init?(name:content:)`
+### `init(target:content:)`
 
 ``` swift
-public convenience init?(name: String, content: String?)
+public convenience init(target: String, content: String?) 
 ```
 
 ### `init?(rawValue:)`
 
 ``` swift
-public required init?(rawValue: UnsafeMutableRawPointer)
+public required init?(rawValue: UnsafeMutableRawPointer) 
+```
+
+### `init(target:_:)`
+
+``` swift
+public convenience init(target: String, @StringBuilder _ builder: () -> String) 
 ```
 
 ## Properties
@@ -27,7 +33,7 @@ public required init?(rawValue: UnsafeMutableRawPointer)
 ### `target`
 
 ``` swift
-var target: String
+public var target: String 
 ```
 
 ## Methods
@@ -35,5 +41,5 @@ var target: String
 ### `remove()`
 
 ``` swift
-public func remove()
+public func remove() 
 ```

@@ -1,7 +1,7 @@
 # Namespace.Kind
 
 ``` swift
-public enum Kind
+public enum Kind: Hashable 
 ```
 
 ## Inheritance
@@ -14,6 +14,14 @@ public enum Kind
 
 ``` swift
 public typealias RawValue = xmlNsType
+```
+
+## Initializers
+
+### `init?(rawValue:)`
+
+``` swift
+public init?(rawValue: xmlNsType) 
 ```
 
 ## Enumeration Cases
@@ -30,18 +38,10 @@ case local
 case global
 ```
 
-## Initializers
-
-### `init?(rawValue:)`
-
-``` swift
-public init?(rawValue: xmlNsType)
-```
-
 ## Properties
 
 ### `rawValue`
 
 ``` swift
-var rawValue: xmlNsType
+public var rawValue: xmlNsType 
 ```

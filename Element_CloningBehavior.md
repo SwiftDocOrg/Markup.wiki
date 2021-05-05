@@ -1,7 +1,7 @@
 # Element.CloningBehavior
 
 ``` swift
-public enum CloningBehavior
+public enum CloningBehavior: Int32 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public enum CloningBehavior
 ### `` `default` ``
 
 ``` swift
-case `default`
+case `default` = 0
 ```
 
 ### `recursive`
@@ -21,7 +21,7 @@ case `default`
 do a recursive copy (properties, namespaces and children when applicable)
 
 ``` swift
-case recursive
+case recursive = 1
 ```
 
 ### `shallow`
@@ -29,5 +29,5 @@ case recursive
 copy properties and namespaces (when applicable)
 
 ``` swift
-case shallow
+case shallow = 2
 ```

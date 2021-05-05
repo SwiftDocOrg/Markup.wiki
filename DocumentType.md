@@ -1,19 +1,19 @@
 # DocumentType
 
 ``` swift
-public final class DocumentType: Node
+public final class DocumentType: Node 
 ```
 
 ## Inheritance
 
-[`Node`](Node)
+[`Node`](./Node)
 
 ## Initializers
 
 ### `init?(rawValue:)`
 
 ``` swift
-public required init?(rawValue: UnsafeMutableRawPointer)
+public required init?(rawValue: UnsafeMutableRawPointer) 
 ```
 
 ## Properties
@@ -21,17 +21,17 @@ public required init?(rawValue: UnsafeMutableRawPointer)
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `externalId`
 
 ``` swift
-var externalId: String?
+public var externalId: String? 
 ```
 
 ### `systemId`
 
 ``` swift
-var systemId: String?
+public var systemId: String? 
 ```

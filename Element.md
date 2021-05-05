@@ -1,25 +1,31 @@
 # Element
 
 ``` swift
-public final class Element: Node
+public final class Element: Node 
 ```
 
 ## Inheritance
 
-[`Node`](Node)
+[`Node`](./Node)
 
 ## Initializers
 
-### `init(name:)`
+### `init(name:attributes:)`
 
 ``` swift
-public convenience init(name: String)
+public convenience init(name: String, attributes: [String: String] = [:]) 
 ```
 
 ### `init?(rawValue:)`
 
 ``` swift
-public required init?(rawValue: UnsafeMutableRawPointer)
+public required init?(rawValue: UnsafeMutableRawPointer) 
+```
+
+### `init(name:attributes:children:)`
+
+``` swift
+public convenience init(name: String, attributes: [String: String] = [:], @DOMBuilder children builder: () -> Node = { DocumentFragment() }) 
 ```
 
 ## Properties
@@ -27,25 +33,25 @@ public required init?(rawValue: UnsafeMutableRawPointer)
 ### `document`
 
 ``` swift
-var document: Document?
+public var document: Document? 
 ```
 
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `namespace`
 
 ``` swift
-var namespace: Namespace?
+public var namespace: Namespace? 
 ```
 
 ### `namespaceDefinitions`
 
 ``` swift
-var namespaceDefinitions: [Namespace]
+public var namespaceDefinitions: [Namespace] 
 ```
 
 ## Methods
@@ -53,59 +59,59 @@ var namespaceDefinitions: [Namespace]
 ### `append(sibling:)`
 
 ``` swift
-public func append(sibling node: Node)
+public func append(sibling node: Node) 
 ```
 
 ### `prepend(sibling:)`
 
 ``` swift
-public func prepend(sibling node: Node)
+public func prepend(sibling node: Node) 
 ```
 
 ### `replace(with:)`
 
 ``` swift
-public func replace(with node: Node)
+public func replace(with node: Node) 
 ```
 
 ### `insert(child:)`
 
 ``` swift
-public func insert(child node: Node)
+public func insert(child node: Node) 
 ```
 
 ### `wrap(inside:)`
 
 ``` swift
-public func wrap(inside element: Element)
+public func wrap(inside element: Element) 
 ```
 
 ### `remove()`
 
 ``` swift
-public func remove()
+public func remove() 
 ```
 
 ### `search(xpath:)`
 
 ``` swift
-public func search(xpath: XPath.Expression) -> [Element]
+public func search(xpath: XPath.Expression) -> [Element] 
 ```
 
 ### `evaluate(xpath:)`
 
 ``` swift
-public func evaluate(xpath: XPath.Expression) -> XPath.Object?
+public func evaluate(xpath: XPath.Expression) -> XPath.Object? 
 ```
 
 ### `search(xpath:)`
 
 ``` swift
-public func search(xpath: XPath.Expression) -> [Element]
+public func search(xpath: XPath.Expression) -> [Element] 
 ```
 
 ### `evaluate(xpath:)`
 
 ``` swift
-public func evaluate(xpath: XPath.Expression) -> XPath.Object?
+public func evaluate(xpath: XPath.Expression) -> XPath.Object? 
 ```

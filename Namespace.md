@@ -1,7 +1,7 @@
 # Namespace
 
 ``` swift
-public final class Namespace: RawRepresentable
+public final class Namespace: RawRepresentable 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public final class Namespace: RawRepresentable
 ### `init(rawValue:)`
 
 ``` swift
-public required init(rawValue: xmlNsPtr)
+public required init(rawValue: xmlNsPtr) 
 ```
 
 ## Properties
@@ -21,23 +21,23 @@ public required init(rawValue: xmlNsPtr)
 ### `context`
 
 ``` swift
-var context: Document?
+public var context: Document? 
 ```
 
 ### `uri`
 
 ``` swift
-var uri: String?
+public var uri: String? 
 ```
 
 ### `prefix`
 
 ``` swift
-var prefix: String?
+public var prefix: String? 
 ```
 
 ### `rawValue`
 
 ``` swift
-var rawValue: xmlNsPtr
+public var rawValue: xmlNsPtr
 ```

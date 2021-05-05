@@ -1,7 +1,7 @@
 # Expression
 
 ``` swift
-public final class Expression: RawRepresentable
+public final class Expression: RawRepresentable 
 ```
 
 ## Inheritance
@@ -13,19 +13,19 @@ public final class Expression: RawRepresentable
 ### `init?(rawValue:)`
 
 ``` swift
-public required init?(rawValue: xmlXPathCompExprPtr)
+public required init?(rawValue: xmlXPathCompExprPtr) 
 ```
 
 ### `init?(_:)`
 
 ``` swift
-public convenience init?(_ string: String)
+public convenience init?(_ string: String) 
 ```
 
 ### `init(stringLiteral:)`
 
 ``` swift
-public convenience init(stringLiteral value: String)
+public convenience init(stringLiteral value: String) 
 ```
 
 ## Properties
@@ -33,5 +33,5 @@ public convenience init(stringLiteral value: String)
 ### `rawValue`
 
 ``` swift
-var rawValue: xmlXPathCompExprPtr
+public var rawValue: xmlXPathCompExprPtr
 ```

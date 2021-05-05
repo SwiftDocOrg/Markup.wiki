@@ -1,7 +1,7 @@
 # Document.Properties
 
 ``` swift
-public struct Properties: OptionSet
+public struct Properties: OptionSet 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct Properties: OptionSet
 ### `init(rawValue:)`
 
 ``` swift
-public init(rawValue: Int32)
+public init(rawValue: Int32) 
 ```
 
 ## Properties
@@ -21,7 +21,7 @@ public init(rawValue: Int32)
 ### `rawValue`
 
 ``` swift
-var rawValue: Int32
+public var rawValue: Int32
 ```
 
 ### `wellFormed`
@@ -29,7 +29,7 @@ var rawValue: Int32
 Document is XML well formed
 
 ``` swift
-let wellFormed
+public static let wellFormed 
 ```
 
 ### `namespaceValid`
@@ -37,7 +37,7 @@ let wellFormed
 Document is Namespace valid
 
 ``` swift
-let namespaceValid
+public static let namespaceValid 
 ```
 
 ### `dtdValid`
@@ -45,7 +45,7 @@ let namespaceValid
 DTD validation was successful
 
 ``` swift
-let dtdValid
+public static let dtdValid 
 ```
 
 ### `performedXIncludeSubstitution`
@@ -53,7 +53,7 @@ let dtdValid
 XInclude substitution was done
 
 ``` swift
-let performedXIncludeSubstitution
+public static let performedXIncludeSubstitution 
 ```
 
 ### `userBuilt`
@@ -61,7 +61,7 @@ let performedXIncludeSubstitution
 Document was built using the API and not by parsing an instance
 
 ``` swift
-let userBuilt
+public static let userBuilt 
 ```
 
 ### `internalProcessing`
@@ -69,5 +69,5 @@ let userBuilt
 Built for internal processing
 
 ``` swift
-let internalProcessing
+public static let internalProcessing 
 ```

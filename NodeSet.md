@@ -1,7 +1,7 @@
 # NodeSet
 
 ``` swift
-public final class NodeSet: RawRepresentable, Hashable
+public final class NodeSet: RawRepresentable, Hashable 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public final class NodeSet: RawRepresentable, Hashable
 ### `init(rawValue:)`
 
 ``` swift
-public init(rawValue: xmlNodeSetPtr)
+public init(rawValue: xmlNodeSetPtr) 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init(rawValue: xmlNodeSetPtr)
 ### `rawValue`
 
 ``` swift
-var rawValue: xmlNodeSetPtr
+public var rawValue: xmlNodeSetPtr
 ```

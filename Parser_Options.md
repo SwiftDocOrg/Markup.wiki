@@ -1,7 +1,7 @@
 # Parser.Options
 
 ``` swift
-public struct Options: OptionSet
+public struct Options: OptionSet 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public struct Options: OptionSet
 ### `init(rawValue:)`
 
 ``` swift
-public init(rawValue: Int32)
+public init(rawValue: Int32) 
 ```
 
 ### `init(rawValue:)`
 
 ``` swift
-public init(rawValue: Int32)
+public init(rawValue: Int32) 
 ```
 
 ## Properties
@@ -27,7 +27,7 @@ public init(rawValue: Int32)
 ### `rawValue`
 
 ``` swift
-var rawValue: Int32
+public var rawValue: Int32
 ```
 
 ### `relaxed`
@@ -35,7 +35,7 @@ var rawValue: Int32
 Relaxed parsing
 
 ``` swift
-let relaxed
+public static let relaxed 
 ```
 
 ### `noDefaultDTD`
@@ -43,7 +43,7 @@ let relaxed
 Do not default a doctype if not found
 
 ``` swift
-let noDefaultDTD
+public static let noDefaultDTD 
 ```
 
 ### `suppressErrors`
@@ -51,7 +51,7 @@ let noDefaultDTD
 Suppress errors
 
 ``` swift
-let suppressErrors
+public static let suppressErrors 
 ```
 
 ### `suppressWarnings`
@@ -59,7 +59,7 @@ let suppressErrors
 Suppress warnings
 
 ``` swift
-let suppressWarnings
+public static let suppressWarnings 
 ```
 
 ### `pedantic`
@@ -67,7 +67,7 @@ let suppressWarnings
 Pedantic error reporting
 
 ``` swift
-let pedantic
+public static let pedantic 
 ```
 
 ### `removeBlankNodes`
@@ -75,7 +75,7 @@ let pedantic
 Remove blank nodes
 
 ``` swift
-let removeBlankNodes
+public static let removeBlankNodes 
 ```
 
 ### `forbidNetworkAccess`
@@ -83,7 +83,7 @@ let removeBlankNodes
 Forbid network access
 
 ``` swift
-let forbidNetworkAccess
+public static let forbidNetworkAccess 
 ```
 
 ### `omitImpliedTags`
@@ -91,7 +91,7 @@ let forbidNetworkAccess
 Do not add implied html/body... elements
 
 ``` swift
-let omitImpliedTags
+public static let omitImpliedTags 
 ```
 
 ### `compact`
@@ -99,7 +99,7 @@ let omitImpliedTags
 Compact small text nodes
 
 ``` swift
-let compact
+public static let compact 
 ```
 
 ### `ignoreDocumentEncodingHint`
@@ -107,13 +107,13 @@ let compact
 Ignore internal document encoding hint
 
 ``` swift
-let ignoreDocumentEncodingHint
+public static let ignoreDocumentEncodingHint 
 ```
 
 ### `rawValue`
 
 ``` swift
-var rawValue: Int32
+public var rawValue: Int32
 ```
 
 ### `relaxed`
@@ -121,7 +121,7 @@ var rawValue: Int32
 Relaxed parser
 
 ``` swift
-let relaxed
+public static let relaxed 
 ```
 
 ### `substituteEntities`
@@ -129,7 +129,7 @@ let relaxed
 Substitute entities.
 
 ``` swift
-let substituteEntities
+public static let substituteEntities 
 ```
 
 ### `loadDTDExternalSubset`
@@ -137,7 +137,7 @@ let substituteEntities
 Load external subset
 
 ``` swift
-let loadDTDExternalSubset
+public static let loadDTDExternalSubset 
 ```
 
 ### `useDefaultDTDAttributes`
@@ -145,7 +145,7 @@ let loadDTDExternalSubset
 Use default DTD attributes
 
 ``` swift
-let useDefaultDTDAttributes
+public static let useDefaultDTDAttributes 
 ```
 
 ### `validateDTD`
@@ -153,7 +153,7 @@ let useDefaultDTDAttributes
 Validate with the DTD
 
 ``` swift
-let validateDTD
+public static let validateDTD 
 ```
 
 ### `suppressErrors`
@@ -161,7 +161,7 @@ let validateDTD
 Suppress errors
 
 ``` swift
-let suppressErrors
+public static let suppressErrors 
 ```
 
 ### `suppressWarnings`
@@ -169,7 +169,7 @@ let suppressErrors
 Suppress warnings
 
 ``` swift
-let suppressWarnings
+public static let suppressWarnings 
 ```
 
 ### `pedantic`
@@ -177,7 +177,7 @@ let suppressWarnings
 Pedantic error reporting
 
 ``` swift
-let pedantic
+public static let pedantic 
 ```
 
 ### `removeBlankNodes`
@@ -185,7 +185,7 @@ let pedantic
 Remove blank nodes
 
 ``` swift
-let removeBlankNodes
+public static let removeBlankNodes 
 ```
 
 ### `useSAX1Interface`
@@ -193,7 +193,7 @@ let removeBlankNodes
 Use the SAX1 interface
 
 ``` swift
-let useSAX1Interface
+public static let useSAX1Interface 
 ```
 
 ### `implementXIncludeSubstitution`
@@ -201,7 +201,7 @@ let useSAX1Interface
 Implement XInclude substituion
 
 ``` swift
-let implementXIncludeSubstitution
+public static let implementXIncludeSubstitution 
 ```
 
 ### `forbidNetworkAccess`
@@ -209,7 +209,7 @@ let implementXIncludeSubstitution
 Forbid network access
 
 ``` swift
-let forbidNetworkAccess
+public static let forbidNetworkAccess 
 ```
 
 ### `noContextDictionaryReuse`
@@ -217,7 +217,7 @@ let forbidNetworkAccess
 Do not reuse the context dictionary
 
 ``` swift
-let noContextDictionaryReuse
+public static let noContextDictionaryReuse 
 ```
 
 ### `removeRedundantNamespaceDeclarations`
@@ -225,7 +225,7 @@ let noContextDictionaryReuse
 Remove redundant namespaces declarations
 
 ``` swift
-let removeRedundantNamespaceDeclarations
+public static let removeRedundantNamespaceDeclarations 
 ```
 
 ### `mergeCDATA`
@@ -233,7 +233,7 @@ let removeRedundantNamespaceDeclarations
 Merge CDATA as text nodes
 
 ``` swift
-let mergeCDATA
+public static let mergeCDATA 
 ```
 
 ### `noXIncludeDelimiterNodes`
@@ -241,7 +241,7 @@ let mergeCDATA
 Do not generate XINCLUDE START/END nodes
 
 ``` swift
-let noXIncludeDelimiterNodes
+public static let noXIncludeDelimiterNodes 
 ```
 
 ### `compact`
@@ -249,17 +249,17 @@ let noXIncludeDelimiterNodes
 Compact small text nodes.
 
 ``` swift
-let compact
+public static let compact 
 ```
 
-> Warning: Modification of the resulting tree isn't allowed
+> 
 
 ### `noXIncludeBaseURIFixup`
 
-Do not fixup XINCLUDE xml:base uris
+Do not fixup XINCLUDE xml:​base uris
 
 ``` swift
-let noXIncludeBaseURIFixup
+public static let noXIncludeBaseURIFixup 
 ```
 
 ### `relaxHardcodedLimits`
@@ -267,7 +267,7 @@ let noXIncludeBaseURIFixup
 Relax any hardcoded limit from the parser
 
 ``` swift
-let relaxHardcodedLimits
+public static let relaxHardcodedLimits 
 ```
 
 ### `ignoreEncodingHint`
@@ -275,7 +275,7 @@ let relaxHardcodedLimits
 Ignore internal document encoding hint
 
 ``` swift
-let ignoreEncodingHint
+public static let ignoreEncodingHint 
 ```
 
 ### `bigLineNumbers`
@@ -283,5 +283,5 @@ let ignoreEncodingHint
 Store big lines numbers in text PSVI field
 
 ``` swift
-let bigLineNumbers
+public static let bigLineNumbers 
 ```

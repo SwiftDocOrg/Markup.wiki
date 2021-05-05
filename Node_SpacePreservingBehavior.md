@@ -1,7 +1,7 @@
 # Node.SpacePreservingBehavior
 
 ``` swift
-public enum SpacePreservingBehavior
+public enum SpacePreservingBehavior: Int32 
 ```
 
 ## Inheritance
@@ -13,11 +13,11 @@ public enum SpacePreservingBehavior
 ### `` `default` ``
 
 ``` swift
-case `default`
+case `default` = 0
 ```
 
 ### `preserve`
 
 ``` swift
-case preserve
+case preserve = 1
 ```

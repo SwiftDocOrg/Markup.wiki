@@ -1,25 +1,25 @@
 # Node
 
 ``` swift
-open class Node: RawRepresentable, Equatable, Hashable, CustomStringConvertible
+open class Node: RawRepresentable, Equatable, Hashable, CustomStringConvertible 
 ```
 
 ## Inheritance
 
-[`Constructable`](Constructable), `CustomStringConvertible`, `Equatable`, `Hashable`, `RawRepresentable`
+[`Constructable`](./Constructable), `CustomStringConvertible`, `Equatable`, `Hashable`, `RawRepresentable`
 
 ## Initializers
 
 ### `init?(rawValue:)`
 
 ``` swift
-public required init?(rawValue: UnsafeMutableRawPointer)
+public required init?(rawValue: UnsafeMutableRawPointer) 
 ```
 
 ### `init?(_:)`
 
 ``` swift
-public convenience init?(_ node: Node?)
+public convenience init?(_ node: Node?) 
 ```
 
 ## Properties
@@ -27,61 +27,61 @@ public convenience init?(_ node: Node?)
 ### `line`
 
 ``` swift
-var line: Int
+public var line: Int 
 ```
 
 ### `isBlank`
 
 ``` swift
-var isBlank: Bool
+public var isBlank: Bool 
 ```
 
 ### `spacePreservingBehavior`
 
 ``` swift
-var spacePreservingBehavior: SpacePreservingBehavior?
+public var spacePreservingBehavior: SpacePreservingBehavior? 
 ```
 
 ### `content`
 
 ``` swift
-var content: String?
+public var content: String? 
 ```
 
 ### `xpath`
 
 ``` swift
-var xpath: String?
+public var xpath: String? 
 ```
 
 ### `rawValue`
 
 ``` swift
-var rawValue: UnsafeMutableRawPointer
+public var rawValue: UnsafeMutableRawPointer
 ```
 
 ### `description`
 
 ``` swift
-var description: String
+open var description: String 
 ```
 
 ### `parent`
 
 ``` swift
-var parent: Node?
+public var parent: Node? 
 ```
 
 ### `previous`
 
 ``` swift
-var previous: Node?
+public var previous: Node? 
 ```
 
 ### `next`
 
 ``` swift
-var next: Node?
+public var next: Node? 
 ```
 
 ## Methods
@@ -89,11 +89,11 @@ var next: Node?
 ### `construct(with:)`
 
 ``` swift
-public static func construct(with rawValue: xmlNodePtr) -> Node?
+public static func construct(with rawValue: xmlNodePtr) -> Node? 
 ```
 
 ### `construct(with:)`
 
 ``` swift
-public static func construct(with rawValue: xmlNodePtr) -> Node?
+public static func construct(with rawValue: xmlNodePtr) -> Node? 
 ```

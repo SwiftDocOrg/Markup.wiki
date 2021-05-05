@@ -1,5 +1,5 @@
 # Parser
 
 ``` swift
-public enum Parser
+public enum Parser 
 ```

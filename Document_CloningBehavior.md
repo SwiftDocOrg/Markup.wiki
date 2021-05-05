@@ -1,7 +1,7 @@
 # Document.CloningBehavior
 
 ``` swift
-public enum CloningBehavior
+public enum CloningBehavior: Int32 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public enum CloningBehavior
 ### `` `default` ``
 
 ``` swift
-case `default`
+case `default` = 0
 ```
 
 ### `recursive`
@@ -21,5 +21,5 @@ case `default`
 If recursive, the content tree will be copied too as well as DTD, namespaces and entities.
 
 ``` swift
-case recursive
+case recursive = 1
 ```
