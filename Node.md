@@ -89,11 +89,11 @@ public var next: Node?
 ### `construct(with:)`
 
 ``` swift
-public static func construct(with rawValue: xmlNodePtr) -> Node? 
+public static func construct(with rawValue: xmlNodePtr?) -> Node? 
 ```
 
 ### `construct(with:)`
 
 ``` swift
-public static func construct(with rawValue: xmlNodePtr) -> Node? 
+public static func construct(with rawValue: xmlNodePtr?) -> Node? 
 ```

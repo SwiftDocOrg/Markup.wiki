@@ -19,7 +19,7 @@ public convenience init(name: String, attributes: [String: String] = [:])
 ### `init?(rawValue:)`
 
 ``` swift
-public required init?(rawValue: UnsafeMutableRawPointer) 
+public required init?(rawValue: UnsafeMutableRawPointer?) 
 ```
 
 ### `init(name:attributes:children:)`

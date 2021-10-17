@@ -18,10 +18,28 @@ public var text: String
 public var children: [Node] 
 ```
 
+### `firstChildElement`
+
+``` swift
+public var firstChildElement: Element? 
+```
+
 ### `firstChildElement(named:)`
 
 ``` swift
 public func firstChildElement(named name: String) -> Element? 
+```
+
+### `lastChildElement`
+
+``` swift
+public var lastChildElement: Element? 
+```
+
+### `lastChildElement(named:)`
+
+``` swift
+public func lastChildElement(named name: String) -> Element? 
 ```
 
 ### `parent`
@@ -42,6 +60,18 @@ public var previous: Node?
 public var next: Node? 
 ```
 
+### `firstChild`
+
+``` swift
+public var firstChild: Node? 
+```
+
+### `lastChild`
+
+``` swift
+public var lastChild: Node? 
+```
+
 ### `unwrap()`
 
 ``` swift
@@ -54,5 +84,5 @@ public var next: Node?
 ### construct(with:​)
 
 ``` swift
-static func construct(with rawValue: xmlNodePtr) -> Node?
+static func construct(with rawValue: xmlNodePtr?) -> Node?
 ```
